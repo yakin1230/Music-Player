@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Music Player</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="music-player">
+
+        <!-- Album Cover -->
+        <div class="album-cover">
+            <img src="assets/images/song1.jpg"
+                 alt="Album Cover"
+                 id="album-cover">
+        </div>
+
+        <!-- Song Details -->
+        <div class="song-details">
+            <h2 id="song-title">Song Title</h2>
+            <p id="artist-name">Artist Name</p>
+        </div>
+
+        <!-- Progress Section -->
+        <div class="progress-section">
+
+            <input type="range"
+                   id="progress"
+                   value="0"
+                   min="0"
+                   max="100">
+
+            <div class="time-container">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+
+        </div>
+
+        <!-- Playback Controls -->
+        <div class="controls">
+
+            <button id="prev-btn" aria-label="Previous Song">
+                &#9198;
+            </button>
+
+            <button id="play-btn" aria-label="Play">
+                &#9654;
+            </button>
+
+            <button id="next-btn" aria-label="Next Song">
+                &#9197;
+            </button>
+
+        </div>
+        <!-- Volume Control -->
+        <div class="volume-section">
+
+            <label for="volume">Volume</label>
+
+            <input type="range"
+                   id="volume"
+                   min="0"
+                   max="1"
+                   step="0.01"
+                   value="1">
+
+        </div>
+        <!-- Playlist -->
+        <div class="playlist-section">
+            <h3>My Playlist</h3>
+            <div id="playlist"></div>
+        </div>
+
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+</html>
