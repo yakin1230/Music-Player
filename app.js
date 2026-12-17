@@ -4,38 +4,38 @@ const songs = [
     {
         title: "Tu Mileya",
         artist: "Darshan Rawal",
-        image: "assets/darshan.jpg",
-        audio: "assets/Tu Mileya.mp3"
+        image: "Assets/darshan.jpg",
+        audio: "Assets/Tu Mileya.mp3"
     },
     {
         title: "Chori Kiya re Jiya",
         artist: "Rahat Fateh",
-        image: "assets/rahat.jpg",
-        audio: "assets/Dabang-2.mp3"
+        image: "Assets/rahat.jpg",
+        audio: "Assets/Dabang-2.mp3"
     },
     {
         title: "Zaroori tha",
         artist: "Rahat Fateh",
-        image: "assets/rahat2.jpg",
-        audio: "assets/Back2-Love.mp3"
+        image: "Assets/rahat2.jpg",
+        audio: "Assets/Back2-Love.mp3"
     },
     {
         title: "Tumne Jab Zulf e Pareshan",
         artist: "Nusrat Fateh",
-        image: "assets/Nusrat Fateh.jpg",
-        audio: "assets/Tumne Jab Zulf.mp3"
+        image: "Assets/Nusrat Fateh.jpg",
+        audio: "Assets/Tumne Jab Zulf.mp3"
     },
     {
         title: "Saiyara",
         artist: "Saiyara",
-        image: "assets/saiayara.jpg",
-        audio: "assets/saiyara.mp3"
+        image: "Assets/saiayara.jpg",
+        audio: "Assets/saiyara.mp3"
     },
     {
         title: "Himalya Putra",
         artist: "Himalya",
-        image: "assets/himalya.jpg",
-        audio: "assets/Himalya Putra.mp3"
+        image: "Assets/himalya.jpg",
+        audio: "Assets/Himalya Putra.mp3"
     }
 ];
 
